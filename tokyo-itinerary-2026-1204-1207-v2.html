@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>12/4–12/7 東京 YOASOBI 演唱會＋賞楓銀杏＋採買最終完整總表</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --surface-alt: #f4efe6;
+      --primary: #1e293b;
+      --text: #1f2937;
+      --text-muted: #4b5563;
+      --border: #e5e7eb;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Hiragino Sans", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    body {
+      padding-bottom: 60px;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #1e293b 0%, #334155 55%, #7c2d12 100%);
+      color: #fff;
+      padding: 28px 20px 24px;
+      text-align: center;
+    }
+
+    header .badge {
+      display: inline-block;
+      background: rgba(251, 191, 36, 0.2);
+      border: 1px solid rgba(251, 191, 36, 0.5);
+      color: #fde68a;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 3px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    header h1 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+
+    /* Sticky Nav */
+    nav.sticky-nav {
+      position: -webkit-sticky;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 12px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      white-space: nowrap;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    nav.sticky-nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    nav.sticky-nav a {
+      text-decoration: none;
+      color: var(--primary);
+      background: var(--surface-alt);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    nav.sticky-nav a:hover,
+    nav.sticky-nav a:active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 18px 14px;
+    }
+
+    /* Section Cards */
+    .section-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+      overflow: hidden;
+      scroll-margin-top: 58px;
+    }
+
+    .section-header {
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .section-header.day1 { background: linear-gradient(90deg, #fffbeb, #ffffff); border-left: 5px solid #d97706; }
+    .section-header.day2 { background: linear-gradient(90deg, #fff1f2, #ffffff); border-left: 5px solid #be123c; }
+    .section-header.day3 { background: linear-gradient(90deg, #eff6ff, #ffffff); border-left: 5px solid #1d4ed8; }
+    .section-header.day4 { background: linear-gradient(90deg, #f0fdf4, #ffffff); border-left: 5px solid #15803d; }
+    .section-header.neutral { background: linear-gradient(90deg, #f8fafc, #ffffff); border-left: 5px solid #334155; }
+
+    .section-title {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .weather-pill {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      color: var(--text-muted);
+    }
+
+    /* Overview Grid */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      padding: 16px;
+    }
+
+    .overview-item {
+      background: #fcfaf7;
+      border: 1px solid #ede7dd;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+    }
+
+    .overview-item strong {
+      display: block;
+      color: #7c2d12;
+      margin-bottom: 4px;
+      font-size: 0.92rem;
+    }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    th {
+      background: #f8fafc;
+      color: #334155;
+      font-weight: 700;
+      text-align: left;
+      padding: 11px 14px;
+      border-bottom: 2px solid var(--border);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:hover td {
+      background-color: #fcfbf9;
+    }
+
+    tr[id^="jp-row-"] {
+      scroll-margin-top: 64px;
+    }
+
+    .time-col {
+      font-weight: 700;
+      color: #1e293b;
+      white-space: nowrap;
+      width: 118px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .target-title {
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 5px;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+
+    .tag-warn { background: #fee2e2; color: #b91c1c; }
+    .tag-star { background: #fef3c7; color: #b45309; }
+    .tag-food { background: #dcfce7; color: #15803d; }
+
+    ul.clean-list {
+      margin: 4px 0 0 18px;
+      padding: 0;
+    }
+
+    ul.clean-list li {
+      margin-bottom: 3px;
+    }
+
+    /* Japanese Lookup Table & Buttons */
+    .jp-name {
+      font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f1f5f9;
+      padding: 6px 10px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-bottom: 6px;
+      font-size: 0.94rem;
+      -webkit-user-select: all;
+      user-select: all;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .btn-mini {
+      display: inline-block;
+      text-decoration: none;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      color: #334155;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .btn-mini:hover,
+    .btn-mini:active {
+      background: #1e293b;
+      color: #fff;
+      border-color: #1e293b;
+    }
+
+    /* Hide JS-only controls unless JS enables them */
+    .js-only {
+      display: none;
+    }
+    html.js-enabled .js-only {
+      display: inline-block;
+    }
+
+    /* Interactive Checklist (Pure CSS + Progressive JS) */
+    .checklist-controls {
+      padding: 12px 16px;
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.85rem;
+    }
+
+    .checklist-group {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .checklist-group:last-child {
+      border-bottom: none;
+    }
+
+    .checklist-group h3 {
+      font-size: 0.95rem;
+      color: #7c2d12;
+      margin-bottom: 10px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #e5e7eb;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 6px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .check-item:hover {
+      background: #f8fafc;
+    }
+
+    .check-item input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin-top: 3px;
+      accent-color: #15803d;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .check-item.done .check-label,
+    .check-item:has(input:checked) .check-label {
+      text-decoration: line-through;
+      color: #9ca3af;
+    }
+
+    .check-label {
+      font-weight: 600;
+      font-size: 0.92rem;
+      display: block;
+    }
+
+    .check-sub {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: block;
+    }
+
+    /* Backup List */
+    .backup-list {
+      padding: 16px 20px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .backup-item {
+      background: #fcfaf7;
+      border: 1px solid #ede7dd;
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+    }
+
+    .backup-item strong {
+      color: #1e293b;
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    /* Pure CSS :target Modal for showing staff (works on iOS Files Quick Look without JS) */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.82);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop:target {
+      display: flex;
+    }
+
+    .modal-overlay-close {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+    }
+
+    .modal-box {
+      position: relative;
+      z-index: 2;
+      background: #fff;
+      border-radius: 16px;
+      max-width: 520px;
+      width: 100%;
+      padding: 28px 22px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .modal-hint {
+      font-size: 0.85rem;
+      color: #64748b;
+      margin-bottom: 14px;
+    }
+
+    .modal-jp {
+      font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", sans-serif;
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.45;
+      margin-bottom: 12px;
+      word-break: break-word;
+    }
+
+    .modal-zh {
+      font-size: 0.95rem;
+      color: #475569;
+      margin-bottom: 22px;
+    }
+
+    .modal-close {
+      display: inline-block;
+      text-decoration: none;
+      background: #1e293b;
+      color: #fff;
+      padding: 10px 28px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0f172a;
+      color: #fff;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s;
+      z-index: 1000;
+    }
+
+    .toast.show {
+      opacity: 1;
+    }
+
+    /* Mobile Responsive Card-like Table */
+    @media (max-width: 720px) {
+      header h1 { font-size: 1.25rem; }
+      table, thead, tbody, th, td, tr { display: block; }
+      thead tr { display: none; }
+      tr {
+        border-bottom: 2px solid #e5e7eb;
+        padding: 10px 14px;
+      }
+      tr:last-child { border-bottom: none; }
+      td {
+        border: none;
+        padding: 4px 0;
+        width: 100% !important;
+      }
+      td.time-col {
+        font-size: 0.95rem;
+        color: #b45309;
+        margin-bottom: 2px;
+      }
+      td[data-label]::before {
+        content: attr(data-label) "：";
+        font-weight: 700;
+        color: #475569;
+        font-size: 0.82rem;
+      }
+    }
+
+    @media print {
+      nav.sticky-nav, .btn-group, .checklist-controls { display: none !important; }
+      body { background: #fff; padding: 0; }
+      .section-card { box-shadow: none; border: 1px solid #ccc; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge">2026.12.04 (五) – 12.07 (一)｜TOKYO TRIP</div>
+    <h1>東京 YOASOBI 演唱會＋賞楓銀杏＋採買最終完整總表</h1>
+    <p>iOS / Android 全平台離線隨身版｜支援檔案 App 直接預覽、放大日文給店員看</p>
+  </header>
+
+  <nav class="sticky-nav">
+    <a href="#overview">行前總覽</a>
+    <a href="#day1">Day 1 (12/4)</a>
+    <a href="#day2">Day 2 (12/5)</a>
+    <a href="#day3">Day 3 (12/6)</a>
+    <a href="#day4">Day 4 (12/7)</a>
+    <a href="#jp-lookup">日文品名速查</a>
+    <a href="#checklist">採買清單</a>
+    <a href="#backups">備案清單</a>
+  </nav>
+
+  <div class="container">
+
+    <!-- 行前關鍵總覽 -->
+    <section id="overview" class="section-card">
+      <div class="section-header neutral">
+        <span class="section-title">行前關鍵總覽（航班・行李・退稅・住宿）</span>
+        <span class="weather-pill">全程刷手機 Suica 進出站</span>
+      </div>
+      <div class="overview-grid">
+        <div class="overview-item">
+          <strong>✈️ 去程航班｜12/4（五）酷航 TR866</strong>
+          06:50 桃園第一航廈起飛 ➔ 10:55 抵達成田第一航廈（<b>05:50 關櫃</b>，凌晨約 04:30 抵機場）。
+        </div>
+        <div class="overview-item">
+          <strong>✈️ 回程航班｜12/7（一）酷航 TR875</strong>
+          19:45 成田第一航廈南翼起飛 ➔ 22:55 抵達桃園第一航廈（<b>18:45 關櫃</b>；深夜已預約機場快捷返家）。
+        </div>
+        <div class="overview-item">
+          <strong>🧳 行李與 2026/11/1 退稅新制</strong>
+          無託運行李，<b>隨身手提 2 件合計限重 10 kg</b>。同日同店未稅滿 ¥5,000 先付含稅價、<b>無密封袋</b>，過隨身安檢前於機場機台／Visit Japan Web 完成海關確認。
+        </div>
+        <div class="overview-item">
+          <strong>🧥 天氣與住宿基地</strong>
+          12/4–12/6 白天溫暖（16–21°C）、早晚偏涼（9–11°C）；<b>12/7（一）轉為濕冷有雨（6–13°C）</b>，必備折疊傘與防風外套。<br>
+          住宿：<b>東京庭之飯店（Hotel Niwa Tokyo）</b>，JR 水道橋站西口步行約 4 分鐘。
+        </div>
+      </div>
+    </section>
+
+    <!-- DAY 1 -->
+    <section id="day1" class="section-card">
+      <div class="section-header day1">
+        <span class="section-title">Day 1｜12/4（五）：快閃店 ➔ Can★Do ➔ 原宿點燈 ➔ 代代木銀杏 ➔ 澀谷 ➔ 新宿 5 大採買</span>
+        <span class="weather-pill">☀️ 晴朗 9–21°C</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>時間</th>
+              <th>行程／景點與採買目標</th>
+              <th>交通方式與班次</th>
+              <th>餐飲與重點提醒</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="time-col">04:30–10:55</td>
+              <td data-label="行程"><span class="target-title">台灣出發 ➔ 抵達成田機場</span>酷航 <b>TR866</b>（06:50 起飛 ➔ 10:55 抵達成田一航）</td>
+              <td data-label="交通">凌晨預約送機至桃園第一航廈（<b>05:50 關櫃</b>）</td>
+              <td data-label="提醒">無託運行李，下機可優先通關入境</td>
+            </tr>
+            <tr>
+              <td class="time-col">11:39–12:50</td>
+              <td data-label="行程"><span class="target-title">機場直衝快閃店車站</span>（無大型行李，免先繞去飯店）</td>
+              <td data-label="交通">成田一航 B1 搭 <b>11:39 Skyliner</b>（12:18 抵日暮里；通關極快可搭 11:13）➔ 轉 <b>JR 山手線</b>（內回り，12 分）至秋葉原 ➔ 同月台轉 <b>JR 中央・總武線</b>（往新宿方向，11 分）直達 <b>信濃町站</b></td>
+              <td data-label="提醒">全程刷手機 Suica 進出站</td>
+            </tr>
+            <tr>
+              <td class="time-col">12:50–13:45</td>
+              <td data-label="行程"><span class="target-title">YOASOBI 官方快閃店（2F）</span>買齊一般巡演周邊</td>
+              <td data-label="交通">出信濃町站驗票閘門即達 <b>アトレ信濃町 2F</b>（12:00–21:00）</td>
+              <td data-label="提醒">先買常規周邊，週六日巨蛋只需專攻會場限定</td>
+            </tr>
+            <tr>
+              <td class="time-col">13:45–14:05</td>
+              <td data-label="行程"><span class="target-title">Can★Do（アトレ信濃町店・同層 2F）</span>找 <b>《葬送的芙莉蓮》刺繡鏡子</b>（¥330）</td>
+              <td data-label="交通">位於<b>同一棟、同一層樓（2F）</b>，快閃店走出來即達</td>
+              <td data-label="提醒">優先看入口話題聯名區</td>
+            </tr>
+            <tr>
+              <td class="time-col">14:05–15:10</td>
+              <td data-label="行程"><span class="target-title">Day 1 午餐 ➔ 搭車前往原宿</span></td>
+              <td data-label="交通">午餐後從 <b>JR 信濃町站</b> 搭 <b>JR 中央・總武線</b>（往新宿方向，2 站約 4 分鐘）至代代木站 ➔ 轉 <b>JR 山手線</b>（外回り，1 站約 2 分鐘）至 <b>原宿站</b></td>
+              <td data-label="餐飲與提醒"><span class="tag tag-food">午餐推薦</span>（信濃町站內同棟）：
+                <ul class="clean-list">
+                  <li><b>鎌倉パスタ アトレ信濃町店</b>（2F 和風生義大利麵）</li>
+                  <li><b>おむすび専科</b>（1F 現做日式飯糰）</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td class="time-col">15:10–16:40</td>
+              <td data-label="行程"><span class="target-title">原宿買哥吉拉大學 T ＋ 表參道聖誕點燈</span>
+                1. <b>niko and ... TOKYO</b>（男裝區買聯名大學 T，¥8,000）<br>
+                2. <b>表參道聖誕點燈</b>（16:30 點亮）
+              </td>
+              <td data-label="交通">從原宿站步行約 5 分鐘至明治通</td>
+              <td data-label="提醒">12 月初約 16:28 日落，逛完衣服走出來剛好接上 16:30 點燈</td>
+            </tr>
+            <tr>
+              <td class="time-col">16:40–18:05</td>
+              <td data-label="行程"><span class="target-title"><span class="tag tag-star">銀杏</span>代代木公園入口銀杏 ➔ 澀谷雙目標採買</span>
+                1. <b>代代木公園（原宿門入口）</b>：拍入口處最大棵金黃銀杏（約 15 分鐘）<br>
+                2. <b>Pokémon Center SHIBUYA</b>（澀谷 PARCO 6F）：塗鴉風「皮卡丘＆超夢」限定徽章<br>
+                3. <b>mont-bell 澀谷店</b>（PARCO 旁，10:30–21:00）：輕量羽絨／防風外套／小包
+              </td>
+              <td data-label="交通">經過原宿站旁的代代木公園入口後，沿公園外圍散步約 10 分鐘直達澀谷 PARCO（兩店相鄰步行 1 分鐘）</td>
+              <td data-label="提醒">若在 mont-bell 買外套，12/7 回程直接穿身上登機不佔 10 kg 額度（旁有 <b>TACO BELL 宮下公園店</b>，可順路買 YOASOBI 聯名套餐）</td>
+            </tr>
+            <tr>
+              <td class="time-col">18:05–20:45</td>
+              <td data-label="行程"><span class="target-title">新宿 5 大目標集中掃貨（依打烊順序）</span>
+                1. <b>Godzilla Store Tokyo</b>（<span class="tag tag-warn">20:00 最早打烊</span>）：摩斯拉吊飾（4F 有 Seria 可補抽芙莉蓮）<br>
+                2. <b>紀伊國屋書店 新宿本店</b>（21:00 打烊）：BRILMY 雜誌<br>
+                3. <b>J!NS 新宿店</b>（21:30 打烊）：寶可夢眼鏡收納包（旁有 Bic Camera 8F 大創）<br>
+                4. <b>CITEN 新宿店</b>（LUMINE 2 4F，21:00 打烊）：托特包／服飾<br>
+                5. <b>mont-bell 新宿南口店</b>（21:00 打烊，LUMINE 2 斜對面補貨）
+              </td>
+              <td data-label="交通">從 <b>JR 澀谷站</b> 搭 <b>JR 山手線</b>（外回り・往新宿／池袋方向，3–4 分一班）約 7 分鐘直達 <b>新宿站</b>；各店步行皆在 3–5 分鐘內</td>
+              <td data-label="提醒">抵達新宿後務必第一站先衝 <b>20:00 最早打烊</b>的哥吉拉專賣店；最後逛完南口 CITEN 與 mont-bell 剛好進站回飯店</td>
+            </tr>
+            <tr>
+              <td class="time-col">20:45–21:35</td>
+              <td data-label="行程"><span class="target-title">Day 1 晚餐 ➔ 返回飯店入住</span></td>
+              <td data-label="交通">逛完步行回 <b>JR 新宿站</b> 搭 <b>JR 中央・總武線</b>（往千葉方向，12 分）直達 <b>水道橋站</b>，西口步行 4 分鐘至 <b>東京庭之飯店</b></td>
+              <td data-label="餐飲與提醒"><span class="tag tag-food">晚餐推薦</span>（新宿南口）：<br><b>だし茶漬け えん（ルミネ新宿1 B2F）</b>：昆布柴魚高湯茶泡飯，暖胃清爽；回房拆掉 BRILMY 紙盒減重</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- DAY 2 -->
+    <section id="day2" class="section-card">
+      <div class="section-header day2">
+        <span class="section-title">Day 2｜12/5（六）：會場限定 ➔ 小網神社 ➔ 寶可夢 DX ➔ 皇居逆時針大環線 ➔ 秋葉原 ➔ 池袋</span>
+        <span class="weather-pill">⛅ 多雲 9–16°C</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>時間</th>
+              <th>行程／景點與採買目標</th>
+              <th>交通方式與班次</th>
+              <th>餐飲與重點提醒</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="time-col">09:20–11:15</td>
+              <td data-label="行程"><span class="target-title">購買第 1 波會場限定周邊</span>（<b>10:00</b> 場次）</td>
+              <td data-label="交通">從飯店步行約 8 分鐘至 <b>東京巨蛋</b> 物販區</td>
+              <td data-label="提醒"><span class="tag tag-warn">重要</span>買完務必先走回飯店放戰利品，只背輕便小包出門（皇居乾通需隨身安檢）</td>
+            </tr>
+            <tr>
+              <td class="time-col">11:30–13:15</td>
+              <td data-label="行程"><span class="target-title">小網神社參拜 ＋ 寶可夢 TOKYO DX ＋ Day 2 午餐</span>
+                1. <b>小網神社</b>：洗錢、求強運厄除御守<br>
+                2. <b>Pokémon Center TOKYO DX</b>（日本橋高島屋 S.C. 東館 5F）：買 <b>「皮卡丘＆夢幻」限定徽章</b>
+              </td>
+              <td data-label="交通">步行 7 分鐘至 <b>神保町站</b>（站旁有 <b>TACO BELL 神保町店</b>）➔ 搭 <b>地鐵半藏門線</b>（7 分）至 <b>水天宮前站</b>，6 號出口步行 5 分鐘；神社至高島屋步行約 10 分鐘</td>
+              <td data-label="餐飲與提醒"><span class="tag tag-food">午餐推薦</span>（人形町／日本橋／神保町）：
+                <ul class="clean-list">
+                  <li><b>TACO BELL 神保町店</b>（YOASOBI 聯名 <b>Y-BURRITO 套餐 ¥2,200</b>，附識別吊飾，避開巨蛋人潮首選）</li>
+                  <li><b>谷や</b>（手打讚岐烏龍麵）</li>
+                  <li><b>炙処 火ノ膳</b>（鹽烤鯖魚／鮭魚定食）</li>
+                  <li><b>江戸路</b>（現烤雞肉串蓋飯）</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td class="time-col">13:15–14:25</td>
+              <td data-label="行程"><span class="target-title"><span class="tag tag-star">環線 ①</span>皇居乾通一般公開</span>漫步平日不對外開放的 750 公尺皇居紅葉大道（2026 秋季僅開至 12/6）</td>
+              <td data-label="交通">從日本橋高島屋步行約 15 分鐘（或日本橋站搭 <b>地鐵東西線</b> 1 站至 <b>大手町站</b> 步行）前往 <b>坂下門</b></td>
+              <td data-label="提醒">約 13:25 抵坂下門排隊安檢（約 20 分鐘，<b>15:00 前</b>截止入場）➔ 單向賞楓 ➔ 由北端 <b>乾門</b> 退出（若排隊過長或想略過內部，可直接沿外圍護城河往北走）</td>
+            </tr>
+            <tr>
+              <td class="time-col">14:25–15:05</td>
+              <td data-label="行程"><span class="target-title"><span class="tag tag-star">環線 ②</span>北之丸公園 ➔ 武道館銀杏 ➔ 靖國神社</span>順路一線串聯賞楓葉、銀杏大道與震撼大鳥居</td>
+              <td data-label="交通">出 <b>乾門</b> 過馬路即達 <b>北之丸公園</b> ➔ 穿過 <b>日本武道館</b> 旁銀杏道與田安門 ➔ 過馬路即達 <b>靖國神社</b></td>
+              <td data-label="提醒">逛完順著參道往下走 3 分鐘即達地鐵 <b>九段下站</b>（若腳痠想直接去點燈，可從九段下搭半藏門線 2 站直達大手町）</td>
+            </tr>
+            <tr>
+              <td class="time-col">15:05–15:35</td>
+              <td data-label="行程"><span class="target-title"><span class="tag tag-star">環線 ③</span>國會議事堂前／永田町銀杏大道</span>繞著國會議事堂外圍拍整圈金黃銀杏，清幽少人潮</td>
+              <td data-label="交通">從 <b>九段下站</b> 搭 <b>地鐵半藏門線</b>（僅 2 站、約 4 分鐘）至 <b>永田町站</b>，出站步行繞行國會議事堂外圍</td>
+              <td data-label="提醒">搭地鐵跳過西側護城河長坡，省力又省時；拍完直接往東走</td>
+            </tr>
+            <tr>
+              <td class="time-col">15:35–16:05</td>
+              <td data-label="行程"><span class="target-title"><span class="tag tag-star">環線 ④</span>日比谷公園 ➔ 皇居外圍護城河（二重橋前）</span>賞水池楓葉倒影，沿開闊皇居外圍石牆與護城河走回東京車站</td>
+              <td data-label="交通">從議事堂往東步行約 8 分鐘進 <b>日比谷公園</b> ➔ 穿出公園沿 <b>皇居外苑護城河</b> 往北散步約 10 分鐘抵行幸通</td>
+              <td data-label="提醒">天色漸暗前剛好走完公園與護城河外圍，零折返接上 16:00 點燈</td>
+            </tr>
+            <tr>
+              <td class="time-col">16:05–17:45</td>
+              <td data-label="行程"><span class="target-title"><span class="tag tag-star">環線 ⑤ 壓軸</span>丸之內點燈＆聖誕市集 ＋ 丸之內觀景台 ＋ 早晚餐</span>
+                1. <b>行幸通銀杏 16:00 點燈</b>（金黃銀杏＋紅磚東京車站）<br>
+                2. <b>丸之內仲通聖誕市集</b>（Marunouchi Street Park）<br>
+                3. <b>丸之內免費觀景台</b>：<b>KITTE 丸之內 6F 屋上庭園</b> 或 <b>丸大樓 35F 展望空間</b>
+              </td>
+              <td data-label="交通">行幸通步行約 2–3 分鐘即達 KITTE 與丸大樓</td>
+              <td data-label="餐飲與提醒"><b>16:28 日落藍調時刻</b>上觀景台俯瞰燈海最夢幻；<b>16:50 左右</b>下樓吃早晚餐把晚上留給逛街：<br><span class="tag tag-food">晚餐推薦</span> <b>丸之内 YANMO</b>（鮮魚烤魚定食）、<b>しまおでん MIKE</b>（日式關東煮）</td>
+            </tr>
+            <tr>
+              <td class="time-col">17:50–19:05</td>
+              <td data-label="行程"><span class="target-title">秋葉原動漫雜貨巡禮</span>
+                1. <b>秋葉原無線電會館</b>（<span class="tag tag-warn">20:00 打烊優先逛</span>）<br>
+                2. <b>友都八喜 秋葉原</b>（22:00 打烊）
+              </td>
+              <td data-label="交通">從 <b>東京站</b>（丸之內北口進站）搭 <b>JR 山手線（內回り）</b> 或 <b>JR 京濱東北線</b>，2 站（約 4 分鐘）直達 <b>秋葉原站</b></td>
+              <td data-label="提醒">無線電會館 <b>20:00 準時打烊</b>，抵達後第一站先衝這棟，保留時間搭車去池袋</td>
+            </tr>
+            <tr>
+              <td class="time-col">19:10–19:55</td>
+              <td data-label="行程"><span class="target-title">Pokémon Center MEGA TOKYO</span>入手 <b>「皮卡丘＆密勒頓」限定徽章</b></td>
+              <td data-label="交通">從 <b>秋葉原站</b> 搭 <b>JR 山手線（外回り・往上野／池袋方向）</b> 約 18 分鐘至 <b>池袋站</b>，東口步行約 8 分鐘至 <b>太陽城 Alpa 2F</b></td>
+              <td data-label="提醒"><span class="tag tag-warn">20:00 準時打烊</span>直奔店內徽章牆結帳最保險</td>
+            </tr>
+            <tr>
+              <td class="time-col">20:00–21:30</td>
+              <td data-label="行程"><span class="target-title">ROUND1 池袋店：夾 YOASOBI 燈箱夾娃娃機</span></td>
+              <td data-label="交通">太陽城步行約 4 分鐘即達</td>
+              <td data-label="提醒">專攻 11/28 新上架的 <b>ROUND1 限定「YOASOBI 電飾看板風感應燈（迷你燈箱）」</b>；週六 <b>24 小時營業</b>，完全不趕時間</td>
+            </tr>
+            <tr>
+              <td class="time-col">21:30–22:00</td>
+              <td data-label="行程"><span class="target-title">返回飯店休息</span></td>
+              <td data-label="交通">從 <b>池袋站</b> 搭 <b>JR 山手線</b> 至新宿站（9 分）➔ 轉 <b>JR 中央・總武線</b>（往千葉方向，12 分）直達 <b>水道橋站</b></td>
+              <td data-label="提醒">整理戰利品並充飽手機與行動電源</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- DAY 3 -->
+    <section id="day3" class="section-card">
+      <div class="section-header day3">
+        <span class="section-title">Day 3｜12/6（日）：10:30 會場限定 ➔ 小石川後樂園賞楓 ➔ 巨蛋周邊午晚餐 ➔ YOASOBI 演唱會</span>
+        <span class="weather-pill">🌥️ 陰轉短暫雨 11–19°C</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>時間</th>
+              <th>行程／景點與採買目標</th>
+              <th>交通方式與班次</th>
+              <th>餐飲與重點提醒</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="time-col">10:00–11:15</td>
+              <td data-label="行程"><span class="target-title">購買第 2 波會場限定周邊</span>（<b>10:30</b> 場次）</td>
+              <td data-label="交通">從飯店步行約 8 分鐘至 <b>東京巨蛋</b> 物販區</td>
+              <td data-label="提醒">結帳後直接步行前往隔壁小石川後樂園（東門設有投幣式置物櫃；若買太多可先走回飯店放）</td>
+            </tr>
+            <tr>
+              <td class="time-col">11:15–12:25</td>
+              <td data-label="行程"><span class="target-title"><span class="tag tag-star">紅葉祭最終日</span>小石川後樂園賞楓</span>（秋季紅葉祭「深山紅葉を楽しむ」最後一日）</td>
+              <td data-label="交通">從東京巨蛋物販區步行約 <b>3–5 分鐘</b>直達<b>東門</b></td>
+              <td data-label="提醒">門票 <b>¥300</b>（刷手機 Suica 感應入園）；必拍大泉水湖面倒影、蓬萊島與圓月橋（通天橋整修中依指標繞行）</td>
+            </tr>
+            <tr>
+              <td class="time-col">12:25–13:40</td>
+              <td data-label="行程"><span class="target-title">Day 3 午餐 ＋ 最後補貨確認</span></td>
+              <td data-label="交通">出東門步行回東京巨蛋城與正對面 <b>メトロ・エム後楽園</b>（3F 有 JINS、4F 有 DAISO 芙莉蓮刺繡鏡子）</td>
+              <td data-label="餐飲與提醒"><span class="tag tag-food">午餐推薦</span>（東京巨蛋城）：
+                <ul class="clean-list">
+                  <li><b>神座拉麵</b>（白菜清甜湯底，開演前吃不口渴）</li>
+                  <li><b>TORIMIKURA YATAI</b>（現烤炙燒雞腿丼）</li>
+                  <li><b>TACO BELL（巨蛋 22 號閘門旁）</b>：YOASOBI 聯名 <b>「Y-BURRITO」套餐</b>（¥2,200，附識別吊飾）</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td class="time-col">13:40–14:30</td>
+              <td data-label="行程"><span class="target-title">回飯店放戰利品＆進場整裝</span></td>
+              <td data-label="交通">步行返回飯店</td>
+              <td data-label="提醒"><span class="tag tag-warn">必帶檢查</span>隨身小包務必帶齊：<b>實體護照正本（本人確認必備）、已分票完成的電子票、充飽電的手機＋行動電源、潤喉糖、折疊傘</b>（嚴禁帶非官方螢光棒與專業相機）</td>
+            </tr>
+            <tr>
+              <td class="time-col">14:30–20:00</td>
+              <td data-label="行程"><span class="target-title">🎤 YOASOBI「超惑星」東京巨蛋演唱會</span>（<b>14:30 開場 ／ 17:00 開演</b>）</td>
+              <td data-label="交通">建議 14:30–15:30 之間排隊安檢與護照核對進場</td>
+              <td data-label="提醒">散場後往水道橋西口方向步行回飯店，完全免擠散場地鐵人潮</td>
+            </tr>
+            <tr>
+              <td class="time-col">20:00–21:00</td>
+              <td data-label="行程"><span class="target-title">Day 3 晚餐（散場後清爽墊胃）</span></td>
+              <td data-label="交通">沿散場回飯店動線步行可達</td>
+              <td data-label="餐飲與提醒"><span class="tag tag-food">晚餐推薦</span>（水道橋／巨蛋城）：
+                <ul class="clean-list">
+                  <li><b>ソバキチ 東京ドームシティ店</b>（現煮蕎麥麵與日式小料理）</li>
+                  <li><b>はなまるうどん 水道橋西口店</b>（就在水道橋西口旁，清淡烏龍麵暖胃、出餐快免排隊）</li>
+                </ul>
+                <i>（若散場後體力充足，可參考下方「芝公園聖誕市集／六本木點燈」夜間備案）</i>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- DAY 4 -->
+    <section id="day4" class="section-card">
+      <div class="section-header day4">
+        <span class="section-title">Day 4｜12/7（一）：東大正門銀杏大道＋彌生講堂周邊 ➔ 成田山老街＆川豊鰻魚飯 ➔ 19:45 TR875 返台</span>
+        <span class="weather-pill">🌧️ 濕冷有雨 6–13°C</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>時間</th>
+              <th>行程／景點與採買目標</th>
+              <th>交通方式與班次</th>
+              <th>餐飲與重點提醒</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="time-col">09:15–09:30</td>
+              <td data-label="行程"><span class="target-title">飯店退房與 10 kg 手提秤重</span></td>
+              <td data-label="交通">登機箱先寄放飯店櫃檯</td>
+              <td data-label="提醒">把新買的<b>哥吉拉大學 T、mont-bell 外套或 YOASOBI 外套</b>直接穿在身上搭機（保留吊牌與收據，不計入 10 kg 額度）</td>
+            </tr>
+            <tr>
+              <td class="time-col">09:40–11:00</td>
+              <td data-label="行程"><span class="target-title"><span class="tag tag-star">銀杏壓軸</span>東京大學本鄉校區（東大正門銀杏大道 ＋ 彌生講堂周邊）</span>
+                1. <b>東大正門銀杏並木＆安田講堂前</b>：打卡最壯觀的百年巨型銀杏與紅磚建築<br>
+                2. <b>彌生講堂周邊</b>：穿過農正門散步約 5–7 分鐘，拍木造建築與銀杏葉景致
+              </td>
+              <td data-label="交通">從 <b>水道橋站</b> 搭 <b>都營三田線</b> 1 站（2 分）至 <b>春日站</b>，步行約 8 分鐘進校園</td>
+              <td data-label="提醒"><span class="tag tag-warn">雨天備案</span>預報 12/7 轉雨濕冷，若早上下大雨不想戶外走動，可改走下方「淺草寺備案」或直接前往上野／成田</td>
+            </tr>
+            <tr>
+              <td class="time-col">11:00–12:30</td>
+              <td data-label="行程"><span class="target-title">領行李 ➔ 前往京成成田站</span></td>
+              <td data-label="交通">回飯店取登機箱 ➔ 搭車或計程車（約 10 分）至 <b>京成上野站</b> ➔ 搭 <b>11:28 京成本線快特</b>（刷 Suica 免對號，12:30 抵 <b>京成成田站</b>；備選 12:06 發車）</td>
+              <td data-label="提醒">若已買好 Skyliner/N'EX，可先直達機場一航廈寄物後再往回搭 1 站到京成成田</td>
+            </tr>
+            <tr>
+              <td class="time-col">12:35–16:30</td>
+              <td data-label="行程"><span class="target-title">寄物 ➔ 抽川豊號碼牌 ➔ 參拜新勝寺 ＋ Day 4 午餐 ＋ 表參道採買</span></td>
+              <td data-label="交通">登機箱寄放京成成田站西口置物櫃 ➔ 步行 10 分鐘先去 <b>川豊 本店</b>（10:00–17:00）抽號碼牌 ➔ 趁候位步行參拜 <b>成田山新勝寺</b>（16:00 關門）</td>
+              <td data-label="餐飲與提醒"><span class="tag tag-food">午餐推薦</span> <b>Kawatoyo Narita（川豊 本店）</b> 現烤蒲燒鰻魚飯＋清爽鰻肝清湯；<br><b>固體伴手禮（週一營業）：</b> <b>なごみの米屋</b> 花生最中、<b>下田康生堂</b> 鰻魚麵包（無託運避開醬菜湯汁；林田仙貝週一公休）</td>
+            </tr>
+            <tr>
+              <td class="time-col">16:39–19:45</td>
+              <td data-label="行程"><span class="target-title">取行李進機場 ➔ 退稅確認 ➔ Day 4 晚餐 ➔ 搭機返台</span>酷航 <b>TR875</b>（19:45 起飛 ➔ 台灣時間 22:55 抵桃園一航）</td>
+              <td data-label="交通">領取登機箱 ➔ 搭 <b>16:39 京成本線快速</b>（僅 1 站，16:52 抵 <b>成田第一航廈</b>；備選 16:54 發車）</td>
+              <td data-label="提醒"><b>18:45 關櫃</b>；過安檢前先於 4F 免稅自助機台／VJW 完成海關確認；勿帶超過 100 ml 液體／果凍；出境後南翼免稅店可買伴手禮與 <b>Jimny Sierra 3D 鑰匙圈</b>並於免稅區用晚餐</td>
+            </tr>
+            <tr>
+              <td class="time-col">22:55–23:30</td>
+              <td data-label="行程"><span class="target-title">抵達桃園第一航廈 ➔ 搭乘已約好機場快捷返家</span></td>
+              <td data-label="交通">無託運行李走自動通關，約 23:20 可出入境大廳上車</td>
+              <td data-label="提醒">深夜直接搭乘已預約好的機場接送／快捷返家</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 各店打烊時間與日文完整品名速查（純靜態 HTML，iOS 檔案 App 預覽也能 100% 顯示） -->
+    <section id="jp-lookup" class="section-card">
+      <div class="section-header neutral">
+        <span class="section-title">各店打烊時間與「日文完整品名」速查表（共 17 項）</span>
+        <span class="weather-pill">點擊「🔍 放大給店員看」可全螢幕顯示</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>時段與門市（⚠️ 最早打烊）</th>
+              <th>中文品名與參考價</th>
+              <th>日文完整品名（問店員／找貨用）</th>
+            </tr>
+          </thead>
+          <tbody id="jp-table-body">
+            <tr id="jp-row-0">
+              <td data-label="門市"><b>D1 12:50 アトレ信濃町 2F（21:00）</b></td>
+              <td data-label="品名">YOASOBI 巡演一般周邊</td>
+              <td data-label="日文">
+                <div class="jp-name">YOASOBI DOME LIVE 2026 オフィシャルグッズ</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-0">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="YOASOBI DOME LIVE 2026 オフィシャルグッズ" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-1">
+              <td data-label="門市"><b>D1 13:45 Can★Do 信濃町 2F（21:00）</b></td>
+              <td data-label="品名">《葬送的芙莉蓮》刺繡鏡（¥330）</td>
+              <td data-label="日文">
+                <div class="jp-name">葬送のフリーレン 刺繍缶バッジ風ミラー</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-1">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="葬送のフリーレン 刺繍缶バッジ風ミラー" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-2">
+              <td data-label="門市"><b>D1 15:10 niko and... TOKYO（21:00）</b></td>
+              <td data-label="品名">哥吉拉聯名大學 T（¥8,000）</td>
+              <td data-label="日文">
+                <div class="jp-name">【GODZILLA(ゴジラ)】コラボ スウェットプルオーバー</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-2">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="【GODZILLA(ゴジラ)】コラボ スウェットプルオーバー" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-3">
+              <td data-label="門市"><b>D1 16:45 澀谷 PARCO 6F（21:00）</b></td>
+              <td data-label="品名">寶可夢中心 澀谷限定徽章</td>
+              <td data-label="日文">
+                <div class="jp-name">ピンズコレクション Pokemon Center SHIBUYA</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-3">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="ピンズコレクション Pokemon Center SHIBUYA" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-4">
+              <td data-label="門市"><b>D1 16:45 / 19:30 mont-bell 澀谷／新宿南口（21:00）</b></td>
+              <td data-label="品名">mont-bell 輕量外套／隨身包</td>
+              <td data-label="日文">
+                <div class="jp-name">モンベル（mont-bell）ダウンジャケット / サコッシュ</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-4">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="モンベル（mont-bell）ダウンジャケット / サコッシュ" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-5">
+              <td data-label="門市"><span class="tag tag-warn">早打烊</span><b>D1 18:05 Godzilla Store 新宿（⚠️ 20:00）</b></td>
+              <td data-label="品名">摩斯拉登山扣絨毛吊飾（¥1,320）</td>
+              <td data-label="日文">
+                <div class="jp-name">ゴジラかも。カラビナマスコット モスラ</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-5">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="ゴジラかも。カラビナマスコット モスラ" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-6">
+              <td data-label="門市"><b>D1 18:30 紀伊國屋書店 新宿本店（21:00）</b></td>
+              <td data-label="品名">BRILMY 美妝收納附錄雜誌</td>
+              <td data-label="日文">
+                <div class="jp-name">BRILMY 持ち歩きコスメがきれいに収まる！BOOK</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-6">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="BRILMY 持ち歩きコスメがきれいに収まる！BOOK" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-7">
+              <td data-label="門市"><b>D1 19:00 CITEN 新宿 LUMINE 2 4F（21:00）</b></td>
+              <td data-label="品名">CITEN 鋪棉托特包／折疊袋</td>
+              <td data-label="日文">
+                <div class="jp-name">CITEN パデッド トートバッグ / 折り畳みショッパー</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-7">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="CITEN パデッド トートバッグ / 折り畳みショッパー" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-8">
+              <td data-label="門市"><b>D1 19:45 J!NS 新宿店（21:30）</b></td>
+              <td data-label="品名">JINS 寶可夢眼鏡收納包（¥2,500）</td>
+              <td data-label="日文">
+                <div class="jp-name">ポケピース meets JINS HOME® ポーチ型メガネケース</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-8">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="ポケピース meets JINS HOME® ポーチ型メガネケース" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-9">
+              <td data-label="門市"><b>D1–D3 TACO BELL 澀谷／神保町／巨蛋</b></td>
+              <td data-label="品名">YOASOBI 聯名套餐（¥2,200，附吊飾）</td>
+              <td data-label="日文">
+                <div class="jp-name">YOASOBI コラボ「Y-BURRITO」セット</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-9">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="YOASOBI コラボ「Y-BURRITO」セット" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-10">
+              <td data-label="門市"><b>D2–D3 早上 東京巨蛋物販區</b></td>
+              <td data-label="品名">YOASOBI 會場限定周邊</td>
+              <td data-label="日文">
+                <div class="jp-name">YOASOBI DOME LIVE 2026 会場限定グッズ</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-10">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="YOASOBI DOME LIVE 2026 会場限定グッズ" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-11">
+              <td data-label="門市"><b>D2 12:15 日本橋高島屋東館 5F（21:00）</b></td>
+              <td data-label="品名">寶可夢中心 TOKYO DX 徽章（¥770）</td>
+              <td data-label="日文">
+                <div class="jp-name">ロゴピンズ ポケモンセンタートウキョーDX</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-11">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="ロゴピンズ ポケモンセンタートウキョーDX" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-12">
+              <td data-label="門市"><span class="tag tag-warn">早打烊</span><b>D2 17:50 秋葉原無線電會館（⚠️ 20:00）</b></td>
+              <td data-label="品名">動漫模型／一番賞（Yodobashi 至 22:00）</td>
+              <td data-label="日文">
+                <div class="jp-name">ラジオ会館 / ヨドバシカメラ マルチメディアAkiba</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-12">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="ラジオ会館 / ヨドバシカメラ マルチメディアAkiba" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-13">
+              <td data-label="門市"><span class="tag tag-warn">早打烊</span><b>D2 19:10 池袋太陽城 Alpa 2F（⚠️ 20:00）</b></td>
+              <td data-label="品名">寶可夢中心 MEGA TOKYO 徽章（¥770）</td>
+              <td data-label="日文">
+                <div class="jp-name">ロゴピンズ ポケモンセンターメガトウキョー</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-13">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="ロゴピンズ ポケモンセンターメガトウキョー" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-14">
+              <td data-label="門市"><b>D2 20:00 ROUND1 池袋店（週六 24H）</b></td>
+              <td data-label="品名">YOASOBI 迷你燈箱夾娃娃機</td>
+              <td data-label="日文">
+                <div class="jp-name">YOASOBI 電飾看板風センサーライト</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-14">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="YOASOBI 電飾看板風センサーライト" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-15">
+              <td data-label="門市"><b>D4 12:35 成田山表參道（18:00 前）</b></td>
+              <td data-label="品名">花生最中、鰻魚麵包（避開醬菜湯汁）</td>
+              <td data-label="日文">
+                <div class="jp-name">なごみの米屋 ぴーなっつ最中 / 下田康生堂 うなぎパン</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-15">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="なごみの米屋 ぴーなっつ最中 / 下田康生堂 うなぎパン" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+            <tr id="jp-row-16">
+              <td data-label="門市"><b>D4 17:30 成田一航南翼出境後免稅店（21:00）</b></td>
+              <td data-label="品名">Jimny Sierra 3D 限量金屬鑰匙圈</td>
+              <td data-label="日文">
+                <div class="jp-name">SUZUKI JIMNY SIERRA 3D キーホルダー（Fa-So-La）</div>
+                <div class="btn-group">
+                  <a class="btn-mini" href="#jp-modal-16">🔍 放大給店員看</a>
+                  <button type="button" class="btn-mini js-only" data-jp="SUZUKI JIMNY SIERRA 3D キーホルダー（Fa-So-La）" onclick="copyJpText(this)">📋 複製日文</button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 互動採買清單（純靜態 HTML 預渲染 + JS 增強記憶） -->
+    <section id="checklist" class="section-card">
+      <div class="section-header neutral">
+        <span class="section-title">預計採買清單（共 16 項）</span>
+        <span class="weather-pill" id="progress-badge">點擊方框可直接打勾</span>
+      </div>
+      <div class="checklist-controls">
+        <span>在 Safari 開啟會自動保存勾選進度；在 iOS「檔案」預覽也可直接點擊打勾。</span>
+        <button type="button" class="btn-mini js-only" onclick="resetChecklist()">重置全部勾選</button>
+      </div>
+      <div id="checklist-container">
+        <div class="checklist-group">
+          <h3>Day 1｜信濃町・原宿・澀谷</h3>
+          
+          <label class="check-item" id="row-buy-1">
+            <input type="checkbox" data-id="buy-1" onchange="toggleCheck('buy-1', this.checked)" />
+            <div>
+              <span class="check-label">YOASOBI 巡演一般周邊（快閃店先買齊）</span>
+              <span class="check-sub">地點：アトレ信濃町 2F（12/4 12:50，營業至 21:00）</span>
+            </div>
+          </label>
+          <label class="check-item" id="row-buy-2">
+            <input type="checkbox" data-id="buy-2" onchange="toggleCheck('buy-2', this.checked)" />
+            <div>
+              <span class="check-label">《葬送的芙莉蓮》刺繡徽章風隨身鏡（¥330）</span>
+              <span class="check-sub">地點：Can★Do アトレ信濃町店 2F（同棟順路抽，全 10 種）</span>
+            </div>
+          </label>
+          <label class="check-item" id="row-buy-3">
+            <input type="checkbox" data-id="buy-3" onchange="toggleCheck('buy-3', this.checked)" />
+            <div>
+              <span class="check-label">niko and ... × 哥吉拉聯名大學 T（¥8,000）</span>
+              <span class="check-sub">地點：niko and ... TOKYO 原宿男裝樓層（營業至 21:00）</span>
+            </div>
+          </label>
+          <label class="check-item" id="row-buy-4">
+            <input type="checkbox" data-id="buy-4" onchange="toggleCheck('buy-4', this.checked)" />
+            <div>
+              <span class="check-label">Pokémon Center SHIBUYA 限定徽章（皮卡丘＆超夢）</span>
+              <span class="check-sub">地點：澀谷 PARCO 6F（塗鴉風限定款，營業至 21:00）</span>
+            </div>
+          </label>
+          <label class="check-item" id="row-buy-15">
+            <input type="checkbox" data-id="buy-15" onchange="toggleCheck('buy-15', this.checked)" />
+            <div>
+              <span class="check-label">mont-bell 戶外服飾／外套／隨身包</span>
+              <span class="check-sub">地點：mont-bell 澀谷店（PARCO 旁）或 新宿南口店（備案：御徒町店）</span>
+            </div>
+          </label>
+        </div>
+        <div class="checklist-group">
+          <h3>Day 1｜新宿集中掃貨</h3>
+          
+          <label class="check-item" id="row-buy-5">
+            <input type="checkbox" data-id="buy-5" onchange="toggleCheck('buy-5', this.checked)" />
+            <div>
+              <span class="check-label">哥吉拉かも。摩斯拉登山扣絨毛吊飾（¥1,320）</span>
+              <span class="check-sub">地點：Godzilla Store Tokyo 新宿マルイアネックス 1F（20:00 最早打烊優先衝）</span>
+            </div>
+          </label>
+          <label class="check-item" id="row-buy-6">
+            <input type="checkbox" data-id="buy-6" onchange="toggleCheck('buy-6', this.checked)" />
+            <div>
+              <span class="check-label">BRILMY 美妝收納附錄雜誌</span>
+              <span class="check-sub">地點：紀伊國屋書店 新宿本店（21:00 打烊；回飯店拆紙盒減重）</span>
+            </div>
+          </label>
+          <label class="check-item" id="row-buy-7">
+            <input type="checkbox" data-id="buy-7" onchange="toggleCheck('buy-7', this.checked)" />
+            <div>
+              <span class="check-label">JINS × 寶可夢 PokéPeace 眼鏡收納包（¥2,500）</span>
+              <span class="check-sub">地點：J!NS 新宿店（21:30 打烊，每人限購 2 個）</span>
+            </div>
+          </label>
+          <label class="check-item" id="row-buy-8">
+            <input type="checkbox" data-id="buy-8" onchange="toggleCheck('buy-8', this.checked)" />
+            <div>
+              <span class="check-label">CITEN 鋪棉透明 LOGO 托特包／折疊購物袋</span>
+              <span class="check-sub">地點：CITEN UNITED ARROWS 新宿店 LUMINE 2 4F（21:00 打烊）</span>
+            </div>
+          </label>
+        </div>
+        <div class="checklist-group">
+          <h3>Day 2 &amp; Day 3｜巨蛋・日本橋・池袋</h3>
+          
+          <label class="check-item" id="row-buy-9">
+            <input type="checkbox" data-id="buy-9" onchange="toggleCheck('buy-9', this.checked)" />
+            <div>
+              <span class="check-label">YOASOBI 東京巨蛋「會場限定周邊」（12/5 10:00 &amp; 12/6 10:30）</span>
+              <span class="check-sub">地點：東京巨蛋周邊物販區（買完先放回飯店再跑行程）</span>
+            </div>
+          </label>
+          <label class="check-item" id="row-buy-16">
+            <input type="checkbox" data-id="buy-16" onchange="toggleCheck('buy-16', this.checked)" />
+            <div>
+              <span class="check-label">YOASOBI × TACO BELL「Y-BURRITO」聯名套餐（¥2,200，附識別吊飾）</span>
+              <span class="check-sub">地點：TACO BELL 神保町店（D2 推薦）、巨蛋 22 號閘門旁（D2–D3）或 澀谷宮下公園店（D1）</span>
+            </div>
+          </label>
+          <label class="check-item" id="row-buy-10">
+            <input type="checkbox" data-id="buy-10" onchange="toggleCheck('buy-10', this.checked)" />
+            <div>
+              <span class="check-label">Pokémon Center TOKYO DX 限定徽章（皮卡丘＆夢幻）</span>
+              <span class="check-sub">地點：日本橋高島屋 S.C. 東館 5F（12/5 中午小網神社旁）</span>
+            </div>
+          </label>
+          <label class="check-item" id="row-buy-11">
+            <input type="checkbox" data-id="buy-11" onchange="toggleCheck('buy-11', this.checked)" />
+            <div>
+              <span class="check-label">Pokémon Center MEGA TOKYO 限定徽章（皮卡丘＆密勒頓）</span>
+              <span class="check-sub">地點：池袋太陽城 Alpa 2F（12/5 晚上務必 20:00 前抵達）</span>
+            </div>
+          </label>
+          <label class="check-item" id="row-buy-12">
+            <input type="checkbox" data-id="buy-12" onchange="toggleCheck('buy-12', this.checked)" />
+            <div>
+              <span class="check-label">YOASOBI 電飾看板風感應燈（迷你燈箱夾娃娃機）</span>
+              <span class="check-sub">地點：ROUND1 池袋店（11/28 新上架限定景品，週六 24 小時營業）</span>
+            </div>
+          </label>
+        </div>
+        <div class="checklist-group">
+          <h3>Day 4｜成田伴手禮</h3>
+          
+          <label class="check-item" id="row-buy-13">
+            <input type="checkbox" data-id="buy-13" onchange="toggleCheck('buy-13', this.checked)" />
+            <div>
+              <span class="check-label">成田山表參道固體點心（花生最中、鰻魚麵包）</span>
+              <span class="check-sub">地點：なごみの米屋 總本店、下田康生堂（避開醬菜湯汁與飲料）</span>
+            </div>
+          </label>
+          <label class="check-item" id="row-buy-14">
+            <input type="checkbox" data-id="buy-14" onchange="toggleCheck('buy-14', this.checked)" />
+            <div>
+              <span class="check-label">成田一航出境後免稅店伴手禮（含 Jimny 3D 金屬鑰匙圈）</span>
+              <span class="check-sub">通過隨身行李安檢後再買，併入折疊購物袋登機</span>
+            </div>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- 完整備案清單 -->
+    <section id="backups" class="section-card">
+      <div class="section-header neutral">
+        <span class="section-title">完整備案清單（依天次分類，視體力、天氣與人潮彈性替換）</span>
+      </div>
+      <div class="backup-list">
+        <div class="backup-item">
+          <strong>1. 明治神宮外苑銀杏林（Day 1 備案）</strong>
+          今年 12 月初銀杏葉已掉落約一半且夜間點燈已結束，已移出主行程；若在信濃町時間非常充裕想順路散步再步行過去即可。
+        </div>
+        <div class="backup-item">
+          <strong>2. 新宿御苑（Day 1 下午備案・冬季 16:00 停止入園／16:30 閉園）</strong>
+          園區寬廣舒適且地圖清楚標示楓葉位置；若想改去散步，需 14:15 一吃完午餐就搭 JR 至新宿站步行前往（約逛 50 分鐘），15:15 再去原宿與表參道。
+        </div>
+        <div class="backup-item">
+          <strong>3. 明治神宮（Day 2 下午備案・12 月 16:10 關門）</strong>
+          若臨時想改去大社參拜，可從日本橋站搭地鐵銀座線轉千代田線至明治神宮前站（約 22 分鐘），15:30 前完成參拜再一車直達二重橋前站看 16:00 點燈。
+        </div>
+        <div class="backup-item">
+          <strong>4. 東京聖誕市集 2026 in 芝公園（Day 3 散場後首選備案・最晚入場 21:00／22:00 閉園）</strong>
+          從水道橋站搭 <b>都營三田線一車直達御成門站（僅 11 分鐘）</b>，A6 出口步行 1 分鐘；進市集建議先買預售票省排隊時間，若超過 21:00 抵達，芝公園外圍 24 小時開放，一樣可拍近距離夜間東京鐵塔。
+        </div>
+        <div class="backup-item">
+          <strong>5. 六本木櫸樹坂「SNOW & BLUE」（亮燈至 22:00）＋ 東京中城（亮燈至 23:00）（Day 3 散場較晚次選備案）</strong>
+          若散場走出巨蛋已接近 20:45、趕不上芝公園 21:00 入場，可從水道橋搭三田線至日比谷站轉日比谷線至六本木站（約 20 分鐘），熄燈時間較晚無門禁壓力。
+        </div>
+        <div class="backup-item">
+          <strong>6. 淺草寺參拜（17:00 關門）＋ 晴空塔寶可夢中心（Day 4 早上雨天替代備案）</strong>
+          若 12/7 早上遇大雨不想逛露天東大銀杏，可於 <b>08:30–10:30</b> 改去有遮雨棚的仲見世通與淺草寺參拜（順道搭東武晴空塔線 1 站收「皮卡丘＆烈空坐」徽章），10:35 搭銀座線 5 分鐘直達上野，無縫銜接 <b>11:28</b> 前往成田的電車。
+        </div>
+        <div class="backup-item">
+          <strong>7. mont-bell 御徒町店（Day 2 晚上或 Day 4 早上補貨備案・10:00–21:00）</strong>
+          位於 JR 御徒町站南口旁，擁有 4 層樓超大賣場；若 Day 1 在澀谷店與新宿南口店未買齊尺寸可順路前往補貨。
+        </div>
+        <div class="backup-item">
+          <strong>8. A-PIT Super Autobacs 東雲（Jimny JB74 配件備案・09:00–21:00）</strong>
+          位於臨海線「東雲站」步行 1–3 分鐘處；若行程提早結束且 10 kg 行李尚有空間，可搭直通臨海線電車前往挑選左駕通用車內配件（避開噴霧與超過 6 cm 隨附金屬工具）。
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Pure CSS :target Modals (Zero-JS support for iOS Files Quick Look) -->
+  
+  <div class="modal-backdrop" id="jp-modal-0">
+    <a class="modal-overlay-close" href="#jp-row-0" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">YOASOBI DOME LIVE 2026 オフィシャルグッズ</div>
+      <div class="modal-zh">YOASOBI 巡演一般周邊（D1 12:50 アトレ信濃町 2F（21:00））</div>
+      <a class="modal-close" href="#jp-row-0">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-1">
+    <a class="modal-overlay-close" href="#jp-row-1" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">葬送のフリーレン 刺繍缶バッジ風ミラー</div>
+      <div class="modal-zh">《葬送的芙莉蓮》刺繡鏡（¥330）（D1 13:45 Can★Do 信濃町 2F（21:00））</div>
+      <a class="modal-close" href="#jp-row-1">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-2">
+    <a class="modal-overlay-close" href="#jp-row-2" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">【GODZILLA(ゴジラ)】コラボ スウェットプルオーバー</div>
+      <div class="modal-zh">哥吉拉聯名大學 T（¥8,000）（D1 15:10 niko and... TOKYO（21:00））</div>
+      <a class="modal-close" href="#jp-row-2">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-3">
+    <a class="modal-overlay-close" href="#jp-row-3" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">ピンズコレクション Pokemon Center SHIBUYA</div>
+      <div class="modal-zh">寶可夢中心 澀谷限定徽章（D1 16:45 澀谷 PARCO 6F（21:00））</div>
+      <a class="modal-close" href="#jp-row-3">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-4">
+    <a class="modal-overlay-close" href="#jp-row-4" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">モンベル（mont-bell）ダウンジャケット / サコッシュ</div>
+      <div class="modal-zh">mont-bell 輕量外套／隨身包（D1 16:45 / 19:30 mont-bell 澀谷／新宿南口（21:00））</div>
+      <a class="modal-close" href="#jp-row-4">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-5">
+    <a class="modal-overlay-close" href="#jp-row-5" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">ゴジラかも。カラビナマスコット モスラ</div>
+      <div class="modal-zh">摩斯拉登山扣絨毛吊飾（¥1,320）（D1 18:05 Godzilla Store 新宿（⚠️ 20:00））</div>
+      <a class="modal-close" href="#jp-row-5">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-6">
+    <a class="modal-overlay-close" href="#jp-row-6" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">BRILMY 持ち歩きコスメがきれいに収まる！BOOK</div>
+      <div class="modal-zh">BRILMY 美妝收納附錄雜誌（D1 18:30 紀伊國屋書店 新宿本店（21:00））</div>
+      <a class="modal-close" href="#jp-row-6">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-7">
+    <a class="modal-overlay-close" href="#jp-row-7" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">CITEN パデッド トートバッグ / 折り畳みショッパー</div>
+      <div class="modal-zh">CITEN 鋪棉托特包／折疊袋（D1 19:00 CITEN 新宿 LUMINE 2 4F（21:00））</div>
+      <a class="modal-close" href="#jp-row-7">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-8">
+    <a class="modal-overlay-close" href="#jp-row-8" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">ポケピース meets JINS HOME® ポーチ型メガネケース</div>
+      <div class="modal-zh">JINS 寶可夢眼鏡收納包（¥2,500）（D1 19:45 J!NS 新宿店（21:30））</div>
+      <a class="modal-close" href="#jp-row-8">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-9">
+    <a class="modal-overlay-close" href="#jp-row-9" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">YOASOBI コラボ「Y-BURRITO」セット</div>
+      <div class="modal-zh">YOASOBI 聯名套餐（¥2,200，附吊飾）（D1–D3 TACO BELL 澀谷／神保町／巨蛋）</div>
+      <a class="modal-close" href="#jp-row-9">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-10">
+    <a class="modal-overlay-close" href="#jp-row-10" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">YOASOBI DOME LIVE 2026 会場限定グッズ</div>
+      <div class="modal-zh">YOASOBI 會場限定周邊（D2–D3 早上 東京巨蛋物販區）</div>
+      <a class="modal-close" href="#jp-row-10">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-11">
+    <a class="modal-overlay-close" href="#jp-row-11" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">ロゴピンズ ポケモンセンタートウキョーDX</div>
+      <div class="modal-zh">寶可夢中心 TOKYO DX 徽章（¥770）（D2 12:15 日本橋高島屋東館 5F（21:00））</div>
+      <a class="modal-close" href="#jp-row-11">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-12">
+    <a class="modal-overlay-close" href="#jp-row-12" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">ラジオ会館 / ヨドバシカメラ マルチメディアAkiba</div>
+      <div class="modal-zh">動漫模型／一番賞（Yodobashi 至 22:00）（D2 17:50 秋葉原無線電會館（⚠️ 20:00））</div>
+      <a class="modal-close" href="#jp-row-12">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-13">
+    <a class="modal-overlay-close" href="#jp-row-13" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">ロゴピンズ ポケモンセンターメガトウキョー</div>
+      <div class="modal-zh">寶可夢中心 MEGA TOKYO 徽章（¥770）（D2 19:10 池袋太陽城 Alpa 2F（⚠️ 20:00））</div>
+      <a class="modal-close" href="#jp-row-13">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-14">
+    <a class="modal-overlay-close" href="#jp-row-14" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">YOASOBI 電飾看板風センサーライト</div>
+      <div class="modal-zh">YOASOBI 迷你燈箱夾娃娃機（D2 20:00 ROUND1 池袋店（週六 24H））</div>
+      <a class="modal-close" href="#jp-row-14">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-15">
+    <a class="modal-overlay-close" href="#jp-row-15" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">なごみの米屋 ぴーなっつ最中 / 下田康生堂 うなぎパン</div>
+      <div class="modal-zh">花生最中、鰻魚麵包（避開醬菜湯汁）（D4 12:35 成田山表參道（18:00 前））</div>
+      <a class="modal-close" href="#jp-row-15">關閉視窗</a>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="jp-modal-16">
+    <a class="modal-overlay-close" href="#jp-row-16" aria-label="關閉"></a>
+    <div class="modal-box">
+      <div class="modal-hint">すみません、こちらの商品はありますか？<br>（請問有這個商品嗎？）</div>
+      <div class="modal-jp">SUZUKI JIMNY SIERRA 3D キーホルダー（Fa-So-La）</div>
+      <div class="modal-zh">Jimny Sierra 3D 限量金屬鑰匙圈（D4 17:30 成田一航南翼出境後免稅店（21:00））</div>
+      <a class="modal-close" href="#jp-row-16">關閉視窗</a>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">已複製日文品名！</div>
+
+  <script>
+    document.documentElement.classList.add("js-enabled");
+
+    function copyJpText(btn) {
+      const text = btn.getAttribute("data-jp") || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast("已複製：" + text));
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast("已複製：" + text);
+      }
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2200);
+    }
+
+    const STORAGE_KEY = "tokyo_trip_2026_1204_checklist";
+
+    function getSavedState() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveState(state) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function syncChecklistFromStorage() {
+      const saved = getSavedState();
+      const boxes = document.querySelectorAll('#checklist-container input[type="checkbox"]');
+      boxes.forEach(cb => {
+        const id = cb.getAttribute("data-id");
+        const isChecked = !!saved[id];
+        cb.checked = isChecked;
+        const row = document.getElementById("row-" + id);
+        if (row) row.classList.toggle("done", isChecked);
+      });
+      updateProgress();
+    }
+
+    function toggleCheck(id, isChecked) {
+      const saved = getSavedState();
+      saved[id] = isChecked;
+      saveState(saved);
+      const row = document.getElementById("row-" + id);
+      if (row) row.classList.toggle("done", isChecked);
+      updateProgress();
+    }
+
+    function updateProgress() {
+      const boxes = document.querySelectorAll('#checklist-container input[type="checkbox"]');
+      const doneCount = Array.from(boxes).filter(cb => cb.checked).length;
+      document.getElementById("progress-badge").textContent = `已完成 ${doneCount} / ${boxes.length} 項`;
+    }
+
+    function resetChecklist() {
+      saveState({});
+      syncChecklistFromStorage();
+      showToast("已重置採買清單");
+    }
+
+    syncChecklistFromStorage();
+  </script>
+</body>
+</html>
